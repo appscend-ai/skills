@@ -1,5 +1,5 @@
 ---
-name: release
+name: app-store-release
 description: "Ship an iOS app update with AppScend: check the new version for what Apple would reject, test it, read TestFlight feedback, write What's New and the review notes, upload and submit, choose how it goes live, and watch the release. Use when the developer is about to release an update, bump the version, upload a new build or submit a new version."
 ---
 

@@ -8,8 +8,8 @@ Agent skills that publish your iOS app to the App Store and get it approved: you
 
 | Skill | What it does | Just this one |
 | --- | --- | --- |
-| `get-approved` | Get an iOS app through Apple's App Review with AppScend | `npx skills add appscend-ai/skills --skill get-approved` |
-| `release` | Prepare and ship a new version with AppScend | `npx skills add appscend-ai/skills --skill release` |
+| `app-store-review` | Get an iOS app through Apple's App Review with AppScend | `npx skills add appscend-ai/skills --skill app-store-review` |
+| `app-store-release` | Prepare and ship a new version with AppScend | `npx skills add appscend-ai/skills --skill app-store-release` |
 
 ## They work through AppScend's MCP server
 
